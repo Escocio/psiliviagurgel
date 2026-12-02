@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/js/music.js", "destination": "/css/music.js" },
     { "source": "/assets/img/:f", "destination": "/:f" },
     { "source": "/assets/video/:f", "destination": "/:f" },
     { "source": "/assets/audio/:f", "destination": "/:f" },
