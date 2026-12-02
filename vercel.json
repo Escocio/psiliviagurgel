@@ -1,13 +1,8 @@
 {
-  "cleanUrls": true,
-  "headers": [
-    {
-      "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
-    },
-    {
-      "source": "/(css|js)/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }]
-    }
+  "rewrites": [
+    { "source": "/assets/img/:f", "destination": "/:f" },
+    { "source": "/assets/video/:f", "destination": "/:f" },
+    { "source": "/assets/audio/:f", "destination": "/:f" },
+    { "source": "/js/:f", "destination": "/:f" }
   ]
 }
